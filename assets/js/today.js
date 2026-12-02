@@ -1,7 +1,7 @@
 // "This week" panel: slides down from the top when you hover over (or tap) the This week button.
 // To update: change TODAY below. News: link directly to a free article (e.g. Yahoo Finance). Links starting with "post.html" or "projects/" are pages on this site.
 const TODAY = {
-  date: "17 November 2026",
+  date: "2 December 2026",
   // Optional: the blog post to announce. Remove this block on days without a new post.
   blog: {
     label: "New on the blog",
@@ -13,16 +13,23 @@ const TODAY = {
   news: [
     {
       label: "Markets",
-      title: "Stock market today: Dow and S&P 500 drop, Nasdaq sinks over 2% as Nvidia leads AI trade lower, Anthropic IPO looms",
-      text: "US stocks fell on Monday 16 November as Nvidia, down about 4%, led AI stocks lower. The Dow lost 1.41%, the S&P 500 about 1.9% and the Nasdaq 2.5%, as investors waited for an Anthropic IPO that could value the company around $1.4 trillion.",
-      link: "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-16-dow-sp-500-nasdaq-nvidia-oil-091631084.html",
+      title: "Stocks rise as chip sector leads AI trade higher",
+      text: "US stocks rose for a third day on Tuesday 1 December after the Nasdaq's sharp fall in November. The Nasdaq gained about 1.3% and the S&P 500 about 0.8%, led by chip stocks. The 10-year Treasury yield rose above 5% after strong jobs and manufacturing data.",
+      link: "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html",
+      source: "Yahoo Finance",
+    },
+    {
+      label: "Investing",
+      title: "Warren Buffett Dead at 96: Will the Berkshire Hathaway Premium Now Fade?",
+      text: "Berkshire Hathaway announced on 1 December that Warren Buffett has died at 96. Greg Abel has led the company as CEO since January, and the article suggests much of the leadership risk may already be priced in. Berkshire's B shares slipped about 1% after hours.",
+      link: "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-dead-96-berkshire-005509928.html",
       source: "Yahoo Finance",
     },
     {
       label: "AI",
-      title: "US Moves To Block China's Remote Access To Nvidia Chips. Five Countries Face Licensing Rules.",
-      text: "A new US Commerce Department rule, reported on Monday 16 November, requires export licenses for advanced AI chips sent to overseas data centers serving Chinese companies. Singapore, Malaysia, Thailand, Indonesia and Brazil also face new licensing rules because of diversion risk.",
-      link: "https://finance.yahoo.com/technology/ai/articles/us-moves-block-chinas-remote-175515293.html",
+      title: "Huang Testifies to Congress While Shares Rise, Says He Never Knowingly Compromised US Security",
+      text: "Nvidia's CEO answered questions from two House committees on 1 December about AI chips reaching China. He said Nvidia has not sold restricted chips to customers it believed would divert them. Nvidia's shares rose 2.7%.",
+      link: "https://finance.yahoo.com/markets/stocks/articles/huang-testifies-congress-while-share-050200000.html",
       source: "Yahoo Finance",
     },
   ],
