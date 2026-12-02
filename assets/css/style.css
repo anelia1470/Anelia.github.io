@@ -1824,3 +1824,6 @@ h3 { font-size: 1.45rem; line-height: 1.15; }
 .work-list p { margin: 6px 0 0; color: var(--ink-soft); font-size: 0.97rem; max-width: 48em; }
 .work-list .tag { font-size: 0.8rem; padding: 4px 10px; border-radius: 999px; background: var(--blush); white-space: nowrap; }
 @media (max-width: 640px) { .work-list a { grid-template-columns: 1fr; gap: 6px; } .work-list .tag { justify-self: start; } }
+
+/* Narrow screens: let table headings wrap so tables fit */
+@media (max-width: 480px) { .prose table th { white-space: normal; vertical-align: bottom; } .prose .post-details table th, .prose .post-details table td { padding: 7px 4px; font-size: 0.84rem; } .post-details table td:first-child { white-space: normal; } }

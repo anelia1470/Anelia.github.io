@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400&family=Unbounded:wght@300;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=3dddc577">
+  <link rel="stylesheet" href="assets/css/style.css?v=a8fa20d6">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -45,17 +45,24 @@
   </div>
 </footer>
 
-<script src="assets/js/today.js?v=f038cd8c"></script>
+<script src="assets/js/today.js?v=76036b1d"></script>
 <script src="assets/js/main.js?v=d824ad07"></script>
 <script>
   (function () {
     const list = document.getElementById("all-posts");
     const filter = document.getElementById("filter");
     loadPosts().then((posts) => {
-      const tags = ["All", ...new Set(posts.map((p) => p.tag || "Note"))];
+      // Group posts by theme; each post keeps its own tag label in the list
+      const GROUPS = {
+        "Deals & valuation": ["Deal notes", "Equity research", "Valuation", "Private equity", "Merger model"],
+        "Markets": ["Event study", "What if", "Sovereign debt"],
+        "AI in finance": ["AI"],
+      };
+      const groupOf = (p) => p.group || Object.keys(GROUPS).find((g) => GROUPS[g].includes(p.tag)) || "Other";
+      const tags = ["All", ...Object.keys(GROUPS)];
       let active = "All";
       function draw() {
-        renderPostList(list, active === "All" ? posts : posts.filter((p) => (p.tag || "Note") === active));
+        renderPostList(list, active === "All" ? posts : posts.filter((p) => groupOf(p) === active));
         filter.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.tag === active)));
       }
       filter.innerHTML = tags.map((t) => `<button type="button" data-tag="${escapeHtml(t)}">${escapeHtml(t)}</button>`).join("");

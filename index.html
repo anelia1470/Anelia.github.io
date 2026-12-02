@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400&family=Unbounded:wght@300;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=3dddc577">
+  <link rel="stylesheet" href="assets/css/style.css?v=a8fa20d6">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -41,9 +41,9 @@
     <div class="wrap hero-grid about-grid about-solo">
       <h2 class="about-title" id="about">About <em>me</em></h2>
       <div class="about-text">
-        <p class="lede">I study for an MSc in Finance at NTNU in Trondheim, and spend my extra hours on courses in IT, AI and digital development.</p>
-        <p class="muted">Wherever I work, I look for the small, everyday problems a team keeps running into, and test whether an AI tool can solve them. Sometimes that's a task at work, sometimes a group project, sometimes just my own workflow.</p>
-        <p class="muted">This blog is my practice space. It lets me follow my own development through the year, and share what I build and what I learn along the way, at my own pace.</p>
+        <p class="lede">I study for an MSc in Finance at NTNU in Trondheim. I analyse companies and deals, and I use data and AI to do it faster.</p>
+        <p class="muted">Alongside my studies, I work in accounting, so I read financial statements every day. On this site, I write deal analyses and research notes on Nordic companies, and share the models behind them.</p>
+        <p class="muted">I also take courses in IT, AI and digital development. That lets me build the tools I need myself, from valuation models in Excel to Python scripts that read financial reports.</p>
         <div class="btn-row">
           <a class="btn btn-primary btn-shine" href="#work">See my work</a>
           <a class="btn btn-ghost" href="blog.html">Read the blog</a>
@@ -66,6 +66,30 @@
       <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="Selected work">
         <button type="button" class="car-btn car-prev" aria-label="Previous project"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         <div class="car-track">
+          <a class="work car-card" href="assets/files/silex-microsystems-research-note.pdf" target="_blank" rel="noopener">
+            <span class="kind">Equity research</span>
+            <h3>Silex Microsystems: a world leader in tiny chips, at a high price</h3>
+            <p>A six-page research note on the Swedish MEMS chip maker after its stock market listing: industry analysis, forecasts, a DCF valuation and a fair value range of SEK 85–115 per share.</p>
+            <ul class="tags"><li>DCF</li><li>Industry analysis</li><li>Excel</li><li>PDF</li></ul>
+          </a>
+          <a class="work car-card" href="post.html?p=elmera-takeover-fortum-audax">
+            <span class="kind">Deal analysis</span>
+            <h3>Bidding war: how Fortum beat Audax to Elmera</h3>
+            <p>A teardown of a Norwegian takeover contest: the two offers, why the higher bid was also the more certain one, and whether Fortum paid too much. Includes a deal model with premiums, multiples and the value of synergies.</p>
+            <ul class="tags"><li>M&amp;A</li><li>Valuation</li><li>Excel</li></ul>
+          </a>
+          <a class="work car-card" href="post.html?p=var-energi-bluenord-merger-model">
+            <span class="kind">Merger model</span>
+            <h3>Vår Energi and BlueNord: does the deal add value per share?</h3>
+            <p>An accretion/dilution model of a real Norwegian deal: pro forma earnings, cash flow and free cash flow per share, break-even synergies and a contribution analysis.</p>
+            <ul class="tags"><li>Merger model</li><li>Accretion/dilution</li><li>Excel</li></ul>
+          </a>
+          <a class="work car-card" href="post.html?p=kkr-ocean-yield-returns">
+            <span class="kind">Private equity</span>
+            <h3>How much did KKR make on Ocean Yield?</h3>
+            <p>Reverse-engineering a private equity return from public reports: what KKR paid in 2021, the dividends it received and the estimated sale price in 2026. KKR appears to have roughly doubled its money, mainly by growing the business.</p>
+            <ul class="tags"><li>IRR &amp; MOIC</li><li>Value bridge</li><li>Excel</li></ul>
+          </a>
           <a class="work car-card" href="projects/rag-financial-documents.html">
             <span class="kind">Applied AI</span>
             <h3>Text or tables? How chunking shapes what AI finds in financial reports</h3>
@@ -76,12 +100,6 @@
               <span></span><span class="hit"></span><span></span><span></span><span></span><span></span>
             </div>
             <ul class="tags"><li>Python</li><li>RAG</li><li>Embeddings</li><li>Evaluation</li></ul>
-          </a>
-          <a class="work car-card" href="assets/files/silex-microsystems-research-note.pdf" target="_blank" rel="noopener">
-            <span class="kind">Equity research</span>
-            <h3>Silex Microsystems: a world leader in tiny chips, at a high price</h3>
-            <p>A six-page research note on the Swedish MEMS chip maker after its stock market listing: industry analysis, forecasts, a DCF valuation and a fair value range of SEK 85–115 per share.</p>
-            <ul class="tags"><li>DCF</li><li>Industry analysis</li><li>Excel</li><li>PDF</li></ul>
           </a>
           <a class="work car-card" href="projects/esg-carbon-returns.html">
             <span class="kind">Sustainable finance</span>
@@ -150,17 +168,24 @@
       <div class="section-head">
         <div>
           <h2>Tools I work with</h2>
-          <p>Python for analysis and AI, SQL for getting data out of databases like WRDS, JavaScript for anything people need to click on, and Excel and Power BI for models and reporting.</p>
+          <p>Excel for valuation and deal models, Python and SQL for financial data and analysis, JavaScript for interactive tools, and Power BI for reporting.</p>
         </div>
       </div>
       <div class="skills">
-        <article class="skill">
+        <article class="skill skill-wide">
+          <h3><span class="swatch" style="background:var(--midnight)"></span>Excel</h3>
+          <p>DCF and deal models, premiums and multiples, and sensitivity tables, built so someone else can follow and audit them.</p>
+<pre class="code"><span class="c">Enterprise value, 5-year DCF:</span>
+=<span class="f">NPV</span>(WACC, FCF_Y1:FCF_Y5)
+  + TerminalValue / (<span class="s">1</span> + WACC)^<span class="s">5</span></pre>
+        </article>
+        <article class="skill skill-wide">
           <h3><span class="swatch" style="background:#1e2bb8"></span>Python</h3>
-          <p>pandas, statsmodels, scikit-learn and LLM tooling for retrieval and evaluation.</p>
-<pre class="code"><span class="c"># Share of evidence found in top k</span>
-<span class="k">def</span> <span class="f">recall_at_k</span>(retrieved, gold, k=<span class="s">5</span>):
-    top = <span class="f">set</span>(retrieved[:k])
-    <span class="k">return</span> <span class="f">len</span>(top &amp; gold) / <span class="f">len</span>(gold)</pre>
+          <p>pandas and statsmodels for market data, event studies and panel regressions, plus AI tools that read financial reports.</p>
+<pre class="code"><span class="c"># Cumulative abnormal return around an event</span>
+<span class="k">def</span> <span class="f">car</span>(stock, market, alpha, beta):
+    abnormal = stock - (alpha + beta * market)
+    <span class="k">return</span> abnormal.<span class="f">cumsum</span>()</pre>
         </article>
         <article class="skill">
           <h3><span class="swatch" style="background:#4c5bff"></span>SQL</h3>
@@ -175,26 +200,19 @@
         </article>
         <article class="skill">
           <h3><span class="swatch" style="background:#8f9cff"></span>JavaScript</h3>
-          <p>Interactive calculators and this site, written without frameworks.</p>
+          <p>Interactive finance calculators and this site, written without frameworks.</p>
 <pre class="code"><span class="c">// Present value of cash flows</span>
 <span class="k">const</span> <span class="f">pv</span> = (flows, r) =&gt;
   flows.<span class="f">reduce</span>((sum, cf, t) =&gt;
     sum + cf / (<span class="s">1</span> + r) ** (t + <span class="s">1</span>), <span class="s">0</span>);</pre>
         </article>
-        <article class="skill skill-wide">
-          <h3><span class="swatch" style="background:var(--midnight)"></span>Excel</h3>
-          <p>Financial models, sensitivity tables and lookups, built so someone else can follow and audit them.</p>
-<pre class="code"><span class="c">Enterprise value, 5-year DCF:</span>
-=<span class="f">NPV</span>(WACC, FCF_Y1:FCF_Y5)
-  + TerminalValue / (<span class="s">1</span> + WACC)^<span class="s">5</span></pre>
-        </article>
-        <article class="skill skill-wide">
+        <article class="skill">
           <h3><span class="swatch" style="background:#c9cfff"></span>Power BI</h3>
-          <p>Dashboards and DAX measures that turn raw data into reporting a board can read.</p>
-<pre class="code">Fee collection rate =
+          <p>Dashboards and DAX measures that turn financial data into reporting a board can read.</p>
+<pre class="code">EBITDA margin =
 <span class="f">DIVIDE</span>(
-    <span class="f">SUM</span>( Payments[Amount] ),
-    <span class="f">SUM</span>( Invoices[Amount] )
+    <span class="f">SUM</span>( PnL[EBITDA] ),
+    <span class="f">SUM</span>( PnL[Revenue] )
 )</pre>
         </article>
       </div>
@@ -219,7 +237,7 @@
   </div>
 </footer>
 
-<script src="assets/js/today.js?v=f038cd8c"></script>
+<script src="assets/js/today.js?v=76036b1d"></script>
 <script src="assets/js/main.js?v=d824ad07"></script>
 <script>
   // Size the banner title so it spans the banner exactly, without stretching the letters

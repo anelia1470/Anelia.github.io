@@ -5,9 +5,9 @@ const TODAY = {
   // Optional: the blog post to announce. Remove this block on days without a new post.
   blog: {
     label: "New on the blog",
-    title: "Silex Microsystems: a world leader in tiny chips, at a price that may already expect a lot",
-    text: "A research note on the Swedish MEMS foundry: strong growth and 35% margins, a costly US expansion ahead, and a DCF value of SEK 85–115 per share against a share price of about SEK 138.",
-    link: "post.html?p=silex-microsystems-research-note",
+    title: "Does Vår Energi's BlueNord deal add value per share? Building a merger model",
+    text: "I built an accretion/dilution model for Vår Energi's purchase of BlueNord. On 2025 figures, the deal appears to lift free cash flow per share by about 13%.",
+    link: "post.html?p=var-energi-bluenord-merger-model",
     cta: "Read the post",
   },
   news: [
