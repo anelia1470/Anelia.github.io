@@ -1,35 +1,28 @@
 // "This week" panel: slides down from the top when you hover over (or tap) the This week button.
 // To update: change TODAY below. News: link directly to a free article (e.g. Yahoo Finance). Links starting with "post.html" or "projects/" are pages on this site.
 const TODAY = {
-  date: "2 December 2026",
+  date: "3 December 2026",
   // Optional: the blog post to announce. Remove this block on days without a new post.
   blog: {
     label: "New on the blog",
-    title: "Does Vår Energi's BlueNord deal add value per share? Building a merger model",
-    text: "I built an accretion/dilution model for Vår Energi's purchase of BlueNord. On 2025 figures, the deal appears to lift free cash flow per share by about 13%.",
-    link: "post.html?p=var-energi-bluenord-merger-model",
+    title: "How much did KKR make on Ocean Yield? Reverse-engineering a private equity return",
+    text: "KKR bought the Norwegian ship lessor Ocean Yield in 2021 and sold it to the Maersk family's holding company in 2026. The price was secret, but the annual reports suggest KKR roughly doubled its money.",
+    link: "post.html?p=kkr-ocean-yield-returns",
     cta: "Read the post",
   },
   news: [
     {
       label: "Markets",
-      title: "Stocks rise as chip sector leads AI trade higher",
-      text: "US stocks rose for a third day on Tuesday 1 December after the Nasdaq's sharp fall in November. The Nasdaq gained about 1.3% and the S&P 500 about 0.8%, led by chip stocks. The 10-year Treasury yield rose above 5% after strong jobs and manufacturing data.",
-      link: "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html",
+      title: "Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink",
+      text: "US stocks were mixed on Wednesday 2 December. The Dow rose 0.6% for a seventh straight gain, the S&P 500 was flat and the Nasdaq fell 0.4% as Nvidia dropped 3% amid scrutiny from Congress and a Justice Department subpoena in a chip-smuggling probe.",
+      link: "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html",
       source: "Yahoo Finance",
     },
     {
-      label: "Investing",
-      title: "Warren Buffett Dead at 96: Will the Berkshire Hathaway Premium Now Fade?",
-      text: "Berkshire Hathaway announced on 1 December that Warren Buffett has died at 96. Greg Abel has led the company as CEO since January, and the article suggests much of the leadership risk may already be priced in. Berkshire's B shares slipped about 1% after hours.",
-      link: "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-dead-96-berkshire-005509928.html",
-      source: "Yahoo Finance",
-    },
-    {
-      label: "AI",
-      title: "Huang Testifies to Congress While Shares Rise, Says He Never Knowingly Compromised US Security",
-      text: "Nvidia's CEO answered questions from two House committees on 1 December about AI chips reaching China. He said Nvidia has not sold restricted chips to customers it believed would divert them. Nvidia's shares rose 2.7%.",
-      link: "https://finance.yahoo.com/markets/stocks/articles/huang-testifies-congress-while-share-050200000.html",
+      label: "Economy",
+      title: "Wall Street Sees US Growth Slowing in 2027 as AI Boom Fades",
+      text: "Economists at JPMorgan, Bank of America, Morgan Stanley and others expect US economic growth of 1.9% to 2.5% in 2027, down from an expected 2.6% in 2026, partly because spending on AI may grow more slowly.",
+      link: "https://finance.yahoo.com/economy/articles/wall-street-sees-us-growth-110000031.html",
       source: "Yahoo Finance",
     },
   ],
