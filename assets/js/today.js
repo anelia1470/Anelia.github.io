@@ -1,7 +1,7 @@
 // "This week" panel: slides down from the top when you hover over (or tap) the This week button.
 // To update: change TODAY below. News: link directly to a free article (e.g. Yahoo Finance). Links starting with "post.html" or "projects/" are pages on this site.
 const TODAY = {
-  date: "3 December 2026",
+  date: "4 December 2026",
   // Optional: the blog post to announce. Remove this block on days without a new post.
   blog: {
     label: "New on the blog",
@@ -12,17 +12,17 @@ const TODAY = {
   },
   news: [
     {
-      label: "Markets",
-      title: "Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink",
-      text: "US stocks were mixed on Wednesday 2 December. The Dow rose 0.6% for a seventh straight gain, the S&P 500 was flat and the Nasdaq fell 0.4% as Nvidia dropped 3% amid scrutiny from Congress and a Justice Department subpoena in a chip-smuggling probe.",
-      link: "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html",
+      label: "Crypto",
+      title: "Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm",
+      text: "Bitcoin fell more than 11% from Wednesday 2 to Thursday 3 December, briefly dropping below $51,000, its lowest since August 2024. The NSA had urged a faster move to quantum-resistant encryption, and major tech companies backed the guidance.",
+      link: "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html",
       source: "Yahoo Finance",
     },
     {
-      label: "Economy",
-      title: "Wall Street Sees US Growth Slowing in 2027 as AI Boom Fades",
-      text: "Economists at JPMorgan, Bank of America, Morgan Stanley and others expect US economic growth of 1.9% to 2.5% in 2027, down from an expected 2.6% in 2026, partly because spending on AI may grow more slowly.",
-      link: "https://finance.yahoo.com/economy/articles/wall-street-sees-us-growth-110000031.html",
+      label: "Jobs",
+      title: "Friday's jobs report is expected to show a labor market that's back to slow growth",
+      text: "Economists expect the US jobs report due on Friday 4 December to show about 90,000 jobs added in November, down from 165,000 in October, with unemployment steady at 4.1%. Traders see a 93% chance the Fed raises rates next week.",
+      link: "https://finance.yahoo.com/economy/article/fridays-jobs-report-is-expected-to-show-a-labor-market-thats-back-to-slow-growth-201632101.html",
       source: "Yahoo Finance",
     },
   ],
