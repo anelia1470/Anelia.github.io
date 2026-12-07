@@ -1,7 +1,7 @@
 // "This week" panel: slides down from the top when you hover over (or tap) the This week button.
 // To update: change TODAY below. News: link directly to a free article (e.g. Yahoo Finance). Links starting with "post.html" or "projects/" are pages on this site.
 const TODAY = {
-  date: "4 December 2026",
+  date: "7 December 2026",
   // Optional: the blog post to announce. Remove this block on days without a new post.
   blog: {
     label: "New on the blog",
@@ -12,17 +12,17 @@ const TODAY = {
   },
   news: [
     {
-      label: "Crypto",
-      title: "Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm",
-      text: "Bitcoin fell more than 11% from Wednesday 2 to Thursday 3 December, briefly dropping below $51,000, its lowest since August 2024. The NSA had urged a faster move to quantum-resistant encryption, and major tech companies backed the guidance.",
-      link: "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html",
+      label: "Markets",
+      title: "US stocks begin 23-hour trading in new era for Wall Street",
+      text: "US stocks began trading 23 hours a day, five days a week, on Monday 7 December, up from 16 hours. Several exchanges, including Nasdaq and NYSE Arca, take part, but analysts warn overnight trading has so far been thin.",
+      link: "https://finance.yahoo.com/markets/stocks/articles/us-stocks-begin-23-hour-023034810.html",
       source: "Yahoo Finance",
     },
     {
-      label: "Jobs",
-      title: "Friday's jobs report is expected to show a labor market that's back to slow growth",
-      text: "Economists expect the US jobs report due on Friday 4 December to show about 90,000 jobs added in November, down from 165,000 in October, with unemployment steady at 4.1%. Traders see a 93% chance the Fed raises rates next week.",
-      link: "https://finance.yahoo.com/economy/article/fridays-jobs-report-is-expected-to-show-a-labor-market-thats-back-to-slow-growth-201632101.html",
+      label: "AI",
+      title: "U.S. stock index futures fall as Anthropic calls for AI slowdown; Fed in focus",
+      text: "US stock futures fell early on Monday 7 December after Anthropic's CEO, Dario Amodei, called for a global slowdown in AI development, and Anthropic's shares dropped 2.5% in premarket trading. Investors also expect the Fed to raise interest rates on Wednesday 9 December.",
+      link: "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html",
       source: "Yahoo Finance",
     },
   ],
