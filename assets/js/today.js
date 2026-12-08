@@ -1,7 +1,7 @@
 // "This week" panel: slides down from the top when you hover over (or tap) the This week button.
 // To update: change TODAY below. News: link directly to a free article (e.g. Yahoo Finance). Links starting with "post.html" or "projects/" are pages on this site.
 const TODAY = {
-  date: "7 December 2026",
+  date: "8 December 2026",
   // Optional: the blog post to announce. Remove this block on days without a new post.
   blog: {
     label: "New on the blog",
@@ -13,16 +13,16 @@ const TODAY = {
   news: [
     {
       label: "Markets",
-      title: "US stocks begin 23-hour trading in new era for Wall Street",
-      text: "US stocks began trading 23 hours a day, five days a week, on Monday 7 December, up from 16 hours. Several exchanges, including Nasdaq and NYSE Arca, take part, but analysts warn overnight trading has so far been thin.",
-      link: "https://finance.yahoo.com/markets/stocks/articles/us-stocks-begin-23-hour-023034810.html",
+      title: "Stock market today: Dow, S&P 500, Nasdaq fall as Nvidia leads chip stocks lower, Tesla stock sinks",
+      text: "On Monday 7 December the S&P 500 fell more than 1% and the Nasdaq about 1.5%, led by chip stocks such as Nvidia. Tesla shares dropped more than 10% after Tesla and SpaceX ended their merger talks.",
+      link: "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html",
       source: "Yahoo Finance",
     },
     {
-      label: "AI",
-      title: "U.S. stock index futures fall as Anthropic calls for AI slowdown; Fed in focus",
-      text: "US stock futures fell early on Monday 7 December after Anthropic's CEO, Dario Amodei, called for a global slowdown in AI development, and Anthropic's shares dropped 2.5% in premarket trading. Investors also expect the Fed to raise interest rates on Wednesday 9 December.",
-      link: "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html",
+      label: "Rates",
+      title: "The Fed is set to raise rates this week. Its next move is less clear.",
+      text: "The US Federal Reserve is widely expected to raise interest rates on Wednesday 9 December, its second increase this year, after a key inflation measure rose to 3.3% in October, a three-year high. Fed officials disagree about what should come next.",
+      link: "https://finance.yahoo.com/economy/article/the-fed-is-set-to-raise-rates-this-week-its-next-move-is-less-clear-120000855.html",
       source: "Yahoo Finance",
     },
   ],
