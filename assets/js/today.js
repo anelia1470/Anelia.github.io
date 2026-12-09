@@ -1,28 +1,22 @@
 // "This week" panel: slides down from the top when you hover over (or tap) the This week button.
 // To update: change TODAY below. News: link directly to a free article (e.g. Yahoo Finance). Links starting with "post.html" or "projects/" are pages on this site.
 const TODAY = {
-  date: "8 December 2026",
+  date: "9 December 2026",
   // Optional: the blog post to announce. Remove this block on days without a new post.
-  blog: {
-    label: "New on the blog",
-    title: "How much did KKR make on Ocean Yield? Reverse-engineering a private equity return",
-    text: "KKR bought the Norwegian ship lessor Ocean Yield in 2021 and sold it to the Maersk family's holding company in 2026. The price was secret, but the annual reports suggest KKR roughly doubled its money.",
-    link: "post.html?p=kkr-ocean-yield-returns",
-    cta: "Read the post",
-  },
+  blog: null,
   news: [
     {
       label: "Markets",
-      title: "Stock market today: Dow, S&P 500, Nasdaq fall as Nvidia leads chip stocks lower, Tesla stock sinks",
-      text: "On Monday 7 December the S&P 500 fell more than 1% and the Nasdaq about 1.5%, led by chip stocks such as Nvidia. Tesla shares dropped more than 10% after Tesla and SpaceX ended their merger talks.",
-      link: "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html",
+      title: "Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus",
+      text: "On Tuesday 8 December the Dow rose 0.63%, the S&P 500 nearly 0.5% and the Nasdaq roughly 0.8%, led by software stocks such as Microsoft, up about 4%. Chip stocks lost momentum as investors awaited the Fed's decision on Wednesday 9 December.",
+      link: "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
       source: "Yahoo Finance",
     },
     {
       label: "Rates",
-      title: "The Fed is set to raise rates this week. Its next move is less clear.",
-      text: "The US Federal Reserve is widely expected to raise interest rates on Wednesday 9 December, its second increase this year, after a key inflation measure rose to 3.3% in October, a three-year high. Fed officials disagree about what should come next.",
-      link: "https://finance.yahoo.com/economy/article/the-fed-is-set-to-raise-rates-this-week-its-next-move-is-less-clear-120000855.html",
+      title: "Wall Street sees the Fed walking a tightrope on rates after hikes",
+      text: "The US Federal Reserve was widely expected to raise interest rates by a quarter point on Wednesday 9 December. Futures prices suggest short-term rates could peak near 4.71% in September 2027, while Apollo's Torsten Slok warns hiking as price pressures ease may be a mistake.",
+      link: "https://finance.yahoo.com/news/wall-street-sees-fed-walking-060822847.html",
       source: "Yahoo Finance",
     },
   ],
