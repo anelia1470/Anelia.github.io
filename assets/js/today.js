@@ -1,22 +1,22 @@
 // "This week" panel: slides down from the top when you hover over (or tap) the This week button.
 // To update: change TODAY below. News: link directly to a free article (e.g. Yahoo Finance). Links starting with "post.html" or "projects/" are pages on this site.
 const TODAY = {
-  date: "9 December 2026",
+  date: "10 December 2026",
   // Optional: the blog post to announce. Remove this block on days without a new post.
   blog: null,
   news: [
     {
-      label: "Markets",
-      title: "Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus",
-      text: "On Tuesday 8 December the Dow rose 0.63%, the S&P 500 nearly 0.5% and the Nasdaq roughly 0.8%, led by software stocks such as Microsoft, up about 4%. Chip stocks lost momentum as investors awaited the Fed's decision on Wednesday 9 December.",
-      link: "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
+      label: "Rates",
+      title: "Fed unanimously raises rates; Treasury yields pull back",
+      text: "On Wednesday 9 December the US Federal Reserve unanimously raised its key interest rate by a quarter point, to a range of 4.00% to 4.25%. Its new projections show at least another half-point of increases in 2027.",
+      link: "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html",
       source: "Yahoo Finance",
     },
     {
-      label: "Rates",
-      title: "Wall Street sees the Fed walking a tightrope on rates after hikes",
-      text: "The US Federal Reserve was widely expected to raise interest rates by a quarter point on Wednesday 9 December. Futures prices suggest short-term rates could peak near 4.71% in September 2027, while Apollo's Torsten Slok warns hiking as price pressures ease may be a mistake.",
-      link: "https://finance.yahoo.com/news/wall-street-sees-fed-walking-060822847.html",
+      label: "Markets",
+      title: "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
+      text: "US stocks were mixed on Wednesday 9 December after the Fed's rate rise: the Dow ended almost unchanged, the Nasdaq rose 0.1% and the S&P 500 edged up. Micron jumped more than 8%, while Microsoft fell over 3%.",
+      link: "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
       source: "Yahoo Finance",
     },
   ],
