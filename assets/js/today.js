@@ -1,22 +1,22 @@
 // "This week" panel: slides down from the top when you hover over (or tap) the This week button.
 // To update: change TODAY below. News: link directly to a free article (e.g. Yahoo Finance). Links starting with "post.html" or "projects/" are pages on this site.
 const TODAY = {
-  date: "10 December 2026",
+  date: "11 December 2026",
   // Optional: the blog post to announce. Remove this block on days without a new post.
   blog: null,
   news: [
     {
-      label: "Rates",
-      title: "Fed unanimously raises rates; Treasury yields pull back",
-      text: "On Wednesday 9 December the US Federal Reserve unanimously raised its key interest rate by a quarter point, to a range of 4.00% to 4.25%. Its new projections show at least another half-point of increases in 2027.",
-      link: "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html",
+      label: "Markets",
+      title: "Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns",
+      text: "US stocks fell sharply on Thursday 10 December: the Dow lost 1,586.58 points (3.13%), and the S&P 500 and Nasdaq each dropped about 3%, amid worries about more Fed rate rises and AI spending. Nvidia fell sharply.",
+      link: "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html",
       source: "Yahoo Finance",
     },
     {
-      label: "Markets",
-      title: "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
-      text: "US stocks were mixed on Wednesday 9 December after the Fed's rate rise: the Dow ended almost unchanged, the Nasdaq rose 0.1% and the S&P 500 edged up. Micron jumped more than 8%, while Microsoft fell over 3%.",
-      link: "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
+      label: "Inflation",
+      title: "Sticky core inflation reading for November keeps Fed's focus on further rate hikes",
+      text: "US consumer prices fell 0.1% in November from October as gas prices dropped, data released on Thursday 10 December showed. Prices were 3.7% higher than a year earlier, and core prices, which exclude food and energy, rose 2.9%.",
+      link: "https://finance.yahoo.com/economy/policy/article/sticky-core-inflation-reading-for-november-keeps-feds-focus-on-further-rate-hikes-135209385.html",
       source: "Yahoo Finance",
     },
   ],
