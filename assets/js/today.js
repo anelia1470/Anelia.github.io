@@ -1,22 +1,22 @@
 // "This week" panel: slides down from the top when you hover over (or tap) the This week button.
 // To update: change TODAY below. News: link directly to a free article (e.g. Yahoo Finance). Links starting with "post.html" or "projects/" are pages on this site.
 const TODAY = {
-  date: "11 December 2026",
+  date: "14 December 2026",
   // Optional: the blog post to announce. Remove this block on days without a new post.
   blog: null,
   news: [
     {
-      label: "Markets",
-      title: "Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns",
-      text: "US stocks fell sharply on Thursday 10 December: the Dow lost 1,586.58 points (3.13%), and the S&P 500 and Nasdaq each dropped about 3%, amid worries about more Fed rate rises and AI spending. Nvidia fell sharply.",
-      link: "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html",
+      label: "AI",
+      title: "'Just getting out of the way': Investors sell AI trade as Nvidia touches 2026 lows",
+      text: "Nvidia shares fell 8% in the week to Friday 11 December, touching their lowest level of 2026 and down 32% so far this year, as investors sold AI stocks after the Fed raised rates and signalled more increases.",
+      link: "https://finance.yahoo.com/markets/article/just-getting-out-of-the-way-investors-sell-ai-trade-as-nvidia-touches-2026-lows-140000701.html",
       source: "Yahoo Finance",
     },
     {
-      label: "Inflation",
-      title: "Sticky core inflation reading for November keeps Fed's focus on further rate hikes",
-      text: "US consumer prices fell 0.1% in November from October as gas prices dropped, data released on Thursday 10 December showed. Prices were 3.7% higher than a year earlier, and core prices, which exclude food and energy, rose 2.9%.",
-      link: "https://finance.yahoo.com/economy/policy/article/sticky-core-inflation-reading-for-november-keeps-feds-focus-on-further-rate-hikes-135209385.html",
+      label: "Economy",
+      title: "The Fed Just Raised Rates. 5 Economic Reports This Week Could Shake Wall Street",
+      text: "The US Federal Reserve raised its key interest rate range to 4.00% to 4.25% on Wednesday 9 December and signalled more increases in 2027. Five US economic reports follow this week, starting with producer prices on Tuesday 15 December.",
+      link: "https://finance.yahoo.com/economy/policy/articles/fed-just-raised-rates-5-155543522.html",
       source: "Yahoo Finance",
     },
   ],
