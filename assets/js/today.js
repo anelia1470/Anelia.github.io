@@ -8,14 +8,14 @@ const TODAY = {
     {
       label: "Markets",
       title: "Markets News, Dec. 14, 2026: Major Indexes Tumble to Start Week as Nvidia, Intel Lead Chip Stock Sell-Off",
-      text: "US stocks fell on Monday 14 December, giving up early gains. The S&P 500, which tracks 500 large US companies, lost 1.2% and the Dow 1%. Chipmakers were hit hard: Nvidia fell 3% and Intel about 5%.",
+      text: "US stocks fell on Monday 14 December, giving up early gains. The S&P 500 index lost 1.2% and the Dow 1%. Chipmakers were hit hard: Nvidia fell 3% and Intel about 5%.",
       link: "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-133813134.html",
       source: "Yahoo Finance",
     },
     {
       label: "Earnings",
       title: "Oracle beats quarterly forecasts as cloud infrastructure revenue surges",
-      text: "Software company Oracle reported on Monday 14 December that quarterly revenue rose 38% to $22.1 billion, more than analysts expected. Heavy investment meant $24.4 billion more cash went out than came in, and its backlog of signed contracts missed forecasts.",
+      text: "Oracle reported on Monday 14 December that quarterly revenue rose 38% to $22.1 billion, more than analysts expected. It spent $30.8 billion on long-term investments, up from $12 billion a year earlier, and its backlog of signed contracts was below forecasts.",
       link: "https://finance.yahoo.com/markets/stocks/articles/oracle-beats-quarterly-forecasts-cloud-213900560.html",
       source: "Yahoo Finance",
     },
