@@ -1,22 +1,22 @@
 // "This week" panel: slides down from the top when you hover over (or tap) the This week button.
 // To update: change TODAY below. News: link directly to a free article (e.g. Yahoo Finance). Links starting with "post.html" or "projects/" are pages on this site.
 const TODAY = {
-  date: "14 December 2026",
+  date: "15 December 2026",
   // Optional: the blog post to announce. Remove this block on days without a new post.
   blog: null,
   news: [
     {
-      label: "AI",
-      title: "'Just getting out of the way': Investors sell AI trade as Nvidia touches 2026 lows",
-      text: "Nvidia shares fell 8% in the week to Friday 11 December, touching their lowest level of 2026 and down 32% so far this year, as investors sold AI stocks after the Fed raised rates and signalled more increases.",
-      link: "https://finance.yahoo.com/markets/article/just-getting-out-of-the-way-investors-sell-ai-trade-as-nvidia-touches-2026-lows-140000701.html",
+      label: "Markets",
+      title: "Markets News, Dec. 14, 2026: Major Indexes Tumble to Start Week as Nvidia, Intel Lead Chip Stock Sell-Off",
+      text: "US stocks fell on Monday 14 December, giving up early gains. The S&P 500, which tracks 500 large US companies, lost 1.2% and the Dow 1%. Chipmakers were hit hard: Nvidia fell 3% and Intel about 5%.",
+      link: "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-133813134.html",
       source: "Yahoo Finance",
     },
     {
-      label: "Economy",
-      title: "The Fed Just Raised Rates. 5 Economic Reports This Week Could Shake Wall Street",
-      text: "The US Federal Reserve raised its key interest rate range to 4.00% to 4.25% on Wednesday 9 December and signalled more increases in 2027. Five US economic reports follow this week, starting with producer prices on Tuesday 15 December.",
-      link: "https://finance.yahoo.com/economy/policy/articles/fed-just-raised-rates-5-155543522.html",
+      label: "Earnings",
+      title: "Oracle beats quarterly forecasts as cloud infrastructure revenue surges",
+      text: "Software company Oracle reported on Monday 14 December that quarterly revenue rose 38% to $22.1 billion, more than analysts expected. Heavy investment meant $24.4 billion more cash went out than came in, and its backlog of signed contracts missed forecasts.",
+      link: "https://finance.yahoo.com/markets/stocks/articles/oracle-beats-quarterly-forecasts-cloud-213900560.html",
       source: "Yahoo Finance",
     },
   ],
