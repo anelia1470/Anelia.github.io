@@ -3,7 +3,11 @@
 const TODAY = {
   date: "15 December 2026",
   // Optional: the blog post to announce. Remove this block on days without a new post.
-  blog: null,
+  blog: {
+    title: "Why are Norwegian companies buying back so many shares?",
+    text: "Sats and Equinor are both buying back shares this December. I look at when a buyback actually helps shareholders, and why the price paid matters more than the headline.",
+    link: "post.html?p=norwegian-share-buybacks",
+  },
   news: [
     {
       label: "Markets",
