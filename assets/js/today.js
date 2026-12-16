@@ -1,26 +1,28 @@
 // "This week" panel: slides down from the top when you hover over (or tap) the This week button.
 // To update: change TODAY below. News: link directly to a free article (e.g. Yahoo Finance). Links starting with "post.html" or "projects/" are pages on this site.
 const TODAY = {
-  date: "15 December 2026",
+  date: "16 December 2026",
   // Optional: the blog post to announce. Remove this block on days without a new post.
   blog: {
+    label: "New on the blog",
     title: "Why are Norwegian companies buying back so many shares?",
-    text: "Sats and Equinor are both buying back shares this December. I look at when a buyback actually helps shareholders, and why the price paid matters more than the headline.",
+    text: "A buyback lifts earnings per share only if the shares are cheaper than the money used to buy them, and Equinor has spent most of its buyback money when its share price was highest.",
     link: "post.html?p=norwegian-share-buybacks",
+    cta: "Read the post",
   },
   news: [
     {
       label: "Markets",
-      title: "Markets News, Dec. 14, 2026: Major Indexes Tumble to Start Week as Nvidia, Intel Lead Chip Stock Sell-Off",
-      text: "US stocks fell on Monday 14 December, giving up early gains. The S&P 500 index lost 1.2% and the Dow 1%. Chipmakers were hit hard: Nvidia fell 3% and Intel about 5%.",
-      link: "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-133813134.html",
+      title: "Dow turns red for 2026 as AI anxieties hammer stock market",
+      text: "US stocks fell on Tuesday 15 December as investors worried that heavy spending on AI may not pay off. The Dow index lost 1.6%, wiping out its gains for 2026, while the S&P 500 fell 1.3% and chipmaker Nvidia 3.6%.",
+      link: "https://finance.yahoo.com/markets/stocks/articles/dow-turns-red-2026-ai-223058297.html",
       source: "Yahoo Finance",
     },
     {
-      label: "Earnings",
-      title: "Oracle beats quarterly forecasts as cloud infrastructure revenue surges",
-      text: "Oracle reported on Monday 14 December that quarterly revenue rose 38% to $22.1 billion, more than analysts expected. It spent $30.8 billion on long-term investments, up from $12 billion a year earlier, and its backlog of signed contracts was below forecasts.",
-      link: "https://finance.yahoo.com/markets/stocks/articles/oracle-beats-quarterly-forecasts-cloud-213900560.html",
+      label: "Inflation",
+      title: "PPI: Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January",
+      text: "US wholesale prices slipped 0.1% in November, but rose 0.4% without food, energy and trade services, double the forecast, data showed on Tuesday 15 December. Traders see an 85% chance that the US central bank raises interest rates again in January.",
+      link: "https://finance.yahoo.com/economy/policy/article/ppi-hotter-than-expected-wholesale-inflation-keeps-fed-rate-hike-in-play-for-january-152942880.html",
       source: "Yahoo Finance",
     },
   ],
