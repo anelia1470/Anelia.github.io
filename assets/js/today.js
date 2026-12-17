@@ -1,7 +1,7 @@
 // "This week" panel: slides down from the top when you hover over (or tap) the This week button.
 // To update: change TODAY below. News: link directly to a free article (e.g. Yahoo Finance). Links starting with "post.html" or "projects/" are pages on this site.
 const TODAY = {
-  date: "16 December 2026",
+  date: "17 December 2026",
   // Optional: the blog post to announce. Remove this block on days without a new post.
   blog: {
     label: "New on the blog",
@@ -13,16 +13,16 @@ const TODAY = {
   news: [
     {
       label: "Markets",
-      title: "Dow turns red for 2026 as AI anxieties hammer stock market",
-      text: "US stocks fell on Tuesday 15 December as investors worried that heavy spending on AI may not pay off. The Dow index lost 1.6%, wiping out its gains for 2026, while the S&P 500 fell 1.3% and chipmaker Nvidia 3.6%.",
-      link: "https://finance.yahoo.com/markets/stocks/articles/dow-turns-red-2026-ai-223058297.html",
+      title: "Stock market today: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip sector higher",
+      text: "US stocks rose on Wednesday 16 December, with the S&P 500 up about 1.2% and the Dow 0.4%. Chipmakers led the gains after Chinese state media said the US and China had agreed to cooperate on chips. Nvidia rose about 3%.",
+      link: "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html",
       source: "Yahoo Finance",
     },
     {
-      label: "Inflation",
-      title: "PPI: Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January",
-      text: "US wholesale prices slipped 0.1% in November, but rose 0.4% without food, energy and trade services, double the forecast, data showed on Tuesday 15 December. Traders see an 85% chance that the US central bank raises interest rates again in January.",
-      link: "https://finance.yahoo.com/economy/policy/article/ppi-hotter-than-expected-wholesale-inflation-keeps-fed-rate-hike-in-play-for-january-152942880.html",
+      label: "Energy",
+      title: "Oil extends climb on Iran shipping attacks, surprise U.S. inventory draw",
+      text: "US crude oil closed 3% higher on Wednesday 16 December, a day after hitting a four-month low. Iran has widened its attacks on commercial ships in the Middle East, and US oil stocks fell by 2.1 million barrels when analysts had expected a rise.",
+      link: "https://finance.yahoo.com/energy/articles/oil-extends-climb-iran-shipping-005148662.html",
       source: "Yahoo Finance",
     },
   ],
