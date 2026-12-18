@@ -1,7 +1,7 @@
 // "This week" panel: slides down from the top when you hover over (or tap) the This week button.
 // To update: change TODAY below. News: link directly to a free article (e.g. Yahoo Finance). Links starting with "post.html" or "projects/" are pages on this site.
 const TODAY = {
-  date: "17 December 2026",
+  date: "18 December 2026",
   // Optional: the blog post to announce. Remove this block on days without a new post.
   blog: {
     label: "New on the blog",
@@ -13,16 +13,16 @@ const TODAY = {
   news: [
     {
       label: "Markets",
-      title: "Stock market today: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip sector higher",
-      text: "US stocks rose on Wednesday 16 December, with the S&P 500 up about 1.2% and the Dow 0.4%. Chipmakers led the gains after Chinese state media said the US and China had agreed to cooperate on chips. Nvidia rose about 3%.",
-      link: "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html",
+      title: "How major US stock indexes fared Thursday 12/17/2026",
+      text: "US stocks rallied on Thursday 17 December. The S&P 500 rose 3.2%, the Dow 2.2% and the Nasdaq 4.1%, led by Nvidia and other companies tied to the artificial intelligence boom.",
+      link: "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html",
       source: "Yahoo Finance",
     },
     {
-      label: "Energy",
-      title: "Oil extends climb on Iran shipping attacks, surprise U.S. inventory draw",
-      text: "US crude oil closed 3% higher on Wednesday 16 December, a day after hitting a four-month low. Iran has widened its attacks on commercial ships in the Middle East, and US oil stocks fell by 2.1 million barrels when analysts had expected a rise.",
-      link: "https://finance.yahoo.com/energy/articles/oil-extends-climb-iran-shipping-005148662.html",
+      label: "Earnings",
+      title: "Micron stock falls despite handily topping estimates amid high expectations",
+      text: "Chipmaker Micron reported quarterly revenue of $63.61 billion on Thursday 17 December, more than 360% higher than a year earlier and above analysts' forecasts. Its shares still fell 4% in trading after the market closed.",
+      link: "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
       source: "Yahoo Finance",
     },
   ],
