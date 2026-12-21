@@ -1,7 +1,7 @@
 // "This week" panel: slides down from the top when you hover over (or tap) the This week button.
 // To update: change TODAY below. News: link directly to a free article (e.g. Yahoo Finance). Links starting with "post.html" or "projects/" are pages on this site.
 const TODAY = {
-  date: "18 December 2026",
+  date: "21 December 2026",
   // Optional: the blog post to announce. Remove this block on days without a new post.
   blog: {
     label: "New on the blog",
@@ -13,16 +13,16 @@ const TODAY = {
   news: [
     {
       label: "Markets",
-      title: "How major US stock indexes fared Thursday 12/17/2026",
-      text: "US stocks rallied on Thursday 17 December. The S&P 500 rose 3.2%, the Dow 2.2% and the Nasdaq 4.1%, led by Nvidia and other companies tied to the artificial intelligence boom.",
-      link: "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html",
+      title: "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus",
+      text: "US stocks ended a winning week on Friday 18 December, with the Nasdaq Composite up 5.51% for the week and the S&P 500 up 3.33%. Market pricing shows about an 84% chance the Fed raises interest rates in January.",
+      link: "https://finance.yahoo.com/markets/stocks/articles/dow-futures-slip-p-500-040133927.html",
       source: "Yahoo Finance",
     },
     {
-      label: "Earnings",
-      title: "Micron stock falls despite handily topping estimates amid high expectations",
-      text: "Chipmaker Micron reported quarterly revenue of $63.61 billion on Thursday 17 December, more than 360% higher than a year earlier and above analysts' forecasts. Its shares still fell 4% in trading after the market closed.",
-      link: "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
+      label: "Stocks",
+      title: "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+      text: "The S&P 500 fell in September, October and November. In the six earlier times this happened since 1950, December ended higher, and a three-day rally up to Friday 18 December has already turned December positive.",
+      link: "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html",
       source: "Yahoo Finance",
     },
   ],
