@@ -1,28 +1,22 @@
 // "This week" panel: slides down from the top when you hover over (or tap) the This week button.
 // To update: change TODAY below. News: link directly to a free article (e.g. Yahoo Finance). Links starting with "post.html" or "projects/" are pages on this site.
 const TODAY = {
-  date: "22 December 2026",
+  date: "23 December 2026",
   // Optional: the blog post to announce. Remove this block on days without a new post.
-  blog: {
-    label: "New on the blog",
-    title: "Why are Norwegian companies buying back so many shares?",
-    text: "A buyback lifts earnings per share only if the shares are cheaper than the money used to buy them, and Equinor has spent most of its buyback money when its share price was highest.",
-    link: "post.html?p=norwegian-share-buybacks",
-    cta: "Read the post",
-  },
+  blog: null,
   news: [
     {
       label: "Markets",
-      title: "Stock market today: Dow, S&P 500, Nasdaq rise for 4th straight day to kick off shortened Christmas week",
-      text: "On Monday 21 December the Dow, S&P 500 and Nasdaq rose for a fourth straight day, with the Dow closing 0.45% higher at 49,799.83. Oil prices kept rising and the 10-year US Treasury yield went above 5%.",
-      link: "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+      title: "How major US stock indexes fared Tuesday 12/22/2026",
+      text: "On Tuesday 22 December the S&P 500 fell 0.4% to 7,318.07, its first loss in five days, and the Nasdaq fell 1.1%. Nvidia and other big chip stocks dropped after Congress approved a bill to keep the most advanced US chips out of China.",
+      link: "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html",
       source: "Yahoo Finance",
     },
     {
-      label: "AI",
-      title: "Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe’s Ire: ‘Unnecessary And Ill-Advised’",
-      text: "The US House of Representatives voted 331-0 for a bill tightening exports of advanced chips to China, after the Senate approved it unanimously. The bill now goes to President Trump; the Dutch government called it \"unnecessary and ill-advised.\"",
-      link: "https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html",
+      label: "Economy",
+      title: "Holiday spending posts surprise jump as shoppers skip air travel, get relief from falling gas prices",
+      text: "Visa said US holiday card and cash sales rose 5% since 1 November, double last year's 2.5% growth, with online shopping up 9.8%. Gas prices fell about 8% from the previous month, while average domestic airfares rose 14%.",
+      link: "https://finance.yahoo.com/economy/articles/holiday-spending-posts-surprise-jump-193720677.html",
       source: "Yahoo Finance",
     },
   ],
