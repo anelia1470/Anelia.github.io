@@ -1,22 +1,22 @@
 // "This week" panel: slides down from the top when you hover over (or tap) the This week button.
 // To update: change TODAY below. News: link directly to a free article (e.g. Yahoo Finance). Links starting with "post.html" or "projects/" are pages on this site.
 const TODAY = {
-  date: "23 December 2026",
+  date: "24 December 2026",
   // Optional: the blog post to announce. Remove this block on days without a new post.
   blog: null,
   news: [
     {
-      label: "Markets",
-      title: "How major US stock indexes fared Tuesday 12/22/2026",
-      text: "On Tuesday 22 December the S&P 500 fell 0.4% to 7,318.07, its first loss in five days, and the Nasdaq fell 1.1%. Nvidia and other big chip stocks dropped after Congress approved a bill to keep the most advanced US chips out of China.",
-      link: "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html",
+      label: "Inflation",
+      title: "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds",
+      text: "Data released on Wednesday 23 December showed US prices measured by the PCE index rose 3.8% in November from a year earlier, above the 3.7% expected. Core prices rose 3.4%, and investors expect the Fed to raise interest rates again in January.",
+      link: "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html",
       source: "Yahoo Finance",
     },
     {
-      label: "Economy",
-      title: "Holiday spending posts surprise jump as shoppers skip air travel, get relief from falling gas prices",
-      text: "Visa said US holiday card and cash sales rose 5% since 1 November, double last year's 2.5% growth, with online shopping up 9.8%. Gas prices fell about 8% from the previous month, while average domestic airfares rose 14%.",
-      link: "https://finance.yahoo.com/economy/articles/holiday-spending-posts-surprise-jump-193720677.html",
+      label: "Trade",
+      title: "US, China agree to extend trade truce for another 6 months, Trump says",
+      text: "On Wednesday 23 December, US officials announced that the US and China will extend their trade truce by six months, to 10 July 2027, holding off threatened tariffs. China agreed not to restrict exports of rare earth minerals.",
+      link: "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html",
       source: "Yahoo Finance",
     },
   ],
