@@ -1,22 +1,22 @@
 // "This week" panel: slides down from the top when you hover over (or tap) the This week button.
 // To update: change TODAY below. News: link directly to a free article (e.g. Yahoo Finance). Links starting with "post.html" or "projects/" are pages on this site.
 const TODAY = {
-  date: "24 December 2026",
+  date: "25 December 2026",
   // Optional: the blog post to announce. Remove this block on days without a new post.
   blog: null,
   news: [
     {
-      label: "Inflation",
-      title: "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds",
-      text: "Data released on Wednesday 23 December showed US prices measured by the PCE index rose 3.8% in November from a year earlier, above the 3.7% expected. Core prices rose 3.4%, and investors expect the Fed to raise interest rates again in January.",
-      link: "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html",
+      label: "Markets",
+      title: "Stock market today: Dow, S&P 500 enjoy second straight weekly gain, Nasdaq rises as tech optimism fuels Santa Claus rally",
+      text: "On Thursday 24 December, in a shortened pre-Christmas session, the Dow rose 0.86%, the S&P 500 0.71% and the Nasdaq 0.63%, helped by the extended US-China trade truce. Markets are closed on Friday 25 December and reopen on Monday 28 December.",
+      link: "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
       source: "Yahoo Finance",
     },
     {
-      label: "Trade",
-      title: "US, China agree to extend trade truce for another 6 months, Trump says",
-      text: "On Wednesday 23 December, US officials announced that the US and China will extend their trade truce by six months, to 10 July 2027, holding off threatened tariffs. China agreed not to restrict exports of rare earth minerals.",
-      link: "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html",
+      label: "Rates",
+      title: "Investors eye Fed minutes to close out volatile US stocks year",
+      text: "On Wednesday 30 December, investors will read the minutes of the Federal Reserve's 8–9 December meeting, where it raised interest rates, for clues about further hikes in 2027. The S&P 500 was on track for a gain of nearly 8% in 2026.",
+      link: "https://finance.yahoo.com/economy/policy/articles/investors-eye-fed-minutes-close-100330836.html",
       source: "Yahoo Finance",
     },
   ],
