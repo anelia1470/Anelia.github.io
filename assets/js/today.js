@@ -1,22 +1,22 @@
 // "This week" panel: slides down from the top when you hover over (or tap) the This week button.
 // To update: change TODAY below. News: link directly to a free article (e.g. Yahoo Finance). Links starting with "post.html" or "projects/" are pages on this site.
 const TODAY = {
-  date: "25 December 2026",
+  date: "28 December 2026",
   // Optional: the blog post to announce. Remove this block on days without a new post.
   blog: null,
   news: [
     {
       label: "Markets",
-      title: "Stock market today: Dow, S&P 500 enjoy second straight weekly gain, Nasdaq rises as tech optimism fuels Santa Claus rally",
-      text: "On Thursday 24 December, in a shortened pre-Christmas session, the Dow rose 0.86%, the S&P 500 0.71% and the Nasdaq 0.63%, helped by the extended US-China trade truce. Markets are closed on Friday 25 December and reopen on Monday 28 December.",
-      link: "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
+      title: "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+      text: "On Monday 28 December, Asian shares fell, with South Korea's Kospi down 1.6% and Tokyo's Nikkei 225 down 0.4%, and US stock futures slipped. AI-related shares dropped as new US limits on Chinese access to advanced chips are expected to take effect soon.",
+      link: "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-us-futures-slip-051340805.html",
       source: "Yahoo Finance",
     },
     {
-      label: "Rates",
-      title: "Investors eye Fed minutes to close out volatile US stocks year",
-      text: "On Wednesday 30 December, investors will read the minutes of the Federal Reserve's 8–9 December meeting, where it raised interest rates, for clues about further hikes in 2027. The S&P 500 was on track for a gain of nearly 8% in 2026.",
-      link: "https://finance.yahoo.com/economy/policy/articles/investors-eye-fed-minutes-close-100330836.html",
+      label: "AI",
+      title: "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations",
+      text: "On Sunday 27 December, President Trump said he will not sign a bill tightening controls on sales of AI chips to China, saying it damages US-China relations. The bill passed Congress without opposition and will still become law without his signature.",
+      link: "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
       source: "Yahoo Finance",
     },
   ],
