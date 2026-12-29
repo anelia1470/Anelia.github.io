@@ -1,22 +1,22 @@
 // "This week" panel: slides down from the top when you hover over (or tap) the This week button.
 // To update: change TODAY below. News: link directly to a free article (e.g. Yahoo Finance). Links starting with "post.html" or "projects/" are pages on this site.
 const TODAY = {
-  date: "28 December 2026",
+  date: "29 December 2026",
   // Optional: the blog post to announce. Remove this block on days without a new post.
   blog: null,
   news: [
     {
       label: "Markets",
-      title: "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
-      text: "On Monday 28 December, Asian shares fell, with South Korea's Kospi down 1.6% and Tokyo's Nikkei 225 down 0.4%, and US stock futures slipped. AI-related shares dropped as new US limits on Chinese access to advanced chips are expected to take effect soon.",
-      link: "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-us-futures-slip-051340805.html",
+      title: "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba",
+      text: "On Monday 28 December, the Dow fell 0.11%, the S&P 500 0.16% and the Nasdaq about 0.4%. Investors reacted to a US strike on Cuba and to a bill limiting AI chip sales to China, which weighed on chip stocks.",
+      link: "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
       source: "Yahoo Finance",
     },
     {
-      label: "AI",
-      title: "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations",
-      text: "On Sunday 27 December, President Trump said he will not sign a bill tightening controls on sales of AI chips to China, saying it damages US-China relations. The bill passed Congress without opposition and will still become law without his signature.",
-      link: "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
+      label: "Asia",
+      title: "Asia shares gain on hopes Cuba tensions will be brief",
+      text: "On Tuesday 29 December, Asian shares rose after Cuba did not retaliate for Monday's US strike, raising hopes the conflict will stay contained. Japan's Nikkei gained 0.8% and South Korean stocks 1.1%, while US crude oil edged up to $80.06 a barrel.",
+      link: "https://finance.yahoo.com/markets/articles/asia-shares-gain-hopes-cuba-004821572.html",
       source: "Yahoo Finance",
     },
   ],
