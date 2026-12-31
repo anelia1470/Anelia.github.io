@@ -1,22 +1,22 @@
 // "This week" panel: slides down from the top when you hover over (or tap) the This week button.
 // To update: change TODAY below. News: link directly to a free article (e.g. Yahoo Finance). Links starting with "post.html" or "projects/" are pages on this site.
 const TODAY = {
-  date: "30 December 2026",
+  date: "31 December 2026",
   // Optional: the blog post to announce. Remove this block on days without a new post.
   blog: null,
   news: [
     {
-      label: "Markets",
-      title: "Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise",
-      text: "On Tuesday 29 December, the S&P 500 fell 0.34%, the Nasdaq 0.61% and the Dow 0.05%. Chipmaker Micron dropped about 4.7%, leading chip stocks lower, while the 10-year US Treasury yield rose to about 5.06%, its highest since early December.",
-      link: "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+      label: "Rates",
+      title: "Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027",
+      text: "Minutes of the US Federal Reserve's December meeting, released on Wednesday 30 December, show almost all officials expect further rate increases. They pencilled in two to three hikes for 2027, and a couple said hikes larger than 0.25 percentage points could be needed.",
+      link: "https://finance.yahoo.com/economy/article/fed-officials-see-gradual-rate-hikes-but-jumbo-hikes-are-on-the-table-for-2027-195613350.html",
       source: "Yahoo Finance",
     },
     {
-      label: "AI",
-      title: "Asia shares stumble, dollar steady ahead of Fed minutes",
-      text: "On Wednesday 30 December, Asian shares fell, led by technology stocks, after Google said a hacker stole code from two of its Gemini AI models. Japan's Nikkei slipped 0.23% and South Korea's Kospi 1.3%, while the dollar stayed near a 22-month high.",
-      link: "https://finance.yahoo.com/markets/world-indices/articles/asia-shares-stumble-dollar-steady-013311436.html",
+      label: "Markets",
+      title: "Stocks dip, dollar stands tall as AI worries loom over 2027",
+      text: "On Thursday 31 December, the last trading day of 2026, an index of Asia-Pacific stocks fell 0.4% amid worries about AI spending and cyberattacks. The US dollar is on track for a nearly 9% rise in 2026, its biggest yearly gain since 2015.",
+      link: "https://finance.yahoo.com/markets/articles/stocks-dip-dollar-stands-tall-031513327.html",
       source: "Yahoo Finance",
     },
   ],
