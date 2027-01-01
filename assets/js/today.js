@@ -1,22 +1,22 @@
 // "This week" panel: slides down from the top when you hover over (or tap) the This week button.
 // To update: change TODAY below. News: link directly to a free article (e.g. Yahoo Finance). Links starting with "post.html" or "projects/" are pages on this site.
 const TODAY = {
-  date: "31 December 2026",
+  date: "1 January 2027",
   // Optional: the blog post to announce. Remove this block on days without a new post.
   blog: null,
   news: [
     {
-      label: "Rates",
-      title: "Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027",
-      text: "Minutes of the US Federal Reserve's December meeting, released on Wednesday 30 December, show almost all officials expect further rate increases. They pencilled in two to three hikes for 2027, and a couple said hikes larger than 0.25 percentage points could be needed.",
-      link: "https://finance.yahoo.com/economy/article/fed-officials-see-gradual-rate-hikes-but-jumbo-hikes-are-on-the-table-for-2027-195613350.html",
+      label: "Markets",
+      title: "Stocks slide to end a bumpy 2026 — as S&P 500 marks worst return in three years",
+      text: "US stocks fell about 0.9% on Thursday 31 December, the last trading day of 2026. Over the full year the S&P 500 rose 6.1%, its weakest return in three years, held back by rising interest rates, a war involving Iran and doubts about AI spending.",
+      link: "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-end-bumpy-2026-215406862.html",
       source: "Yahoo Finance",
     },
     {
-      label: "Markets",
-      title: "Stocks dip, dollar stands tall as AI worries loom over 2027",
-      text: "On Thursday 31 December, the last trading day of 2026, an index of Asia-Pacific stocks fell 0.4% amid worries about AI spending and cyberattacks. The US dollar is on track for a nearly 9% rise in 2026, its biggest yearly gain since 2015.",
-      link: "https://finance.yahoo.com/markets/articles/stocks-dip-dollar-stands-tall-031513327.html",
+      label: "Trade",
+      title: "Copper prices jump after Trump imposes new tariff",
+      text: "US President Trump ordered a 15% tariff on imported refined copper, starting Friday 1 January and rising to 30% in 2028. US copper futures jumped as much as 18% overnight and were still up about 10% on the morning of Thursday 31 December.",
+      link: "https://finance.yahoo.com/markets/commodities/article/copper-prices-jump-after-trump-imposes-new-tariff-163444170.html",
       source: "Yahoo Finance",
     },
   ],
